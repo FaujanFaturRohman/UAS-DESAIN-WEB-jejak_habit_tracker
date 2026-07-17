@@ -1,0 +1,63 @@
+:root {
+  /* === Warna === */
+  --color-bg: #eef0ea;
+  --color-surface: #ffffff;
+  --color-ink: #1e2a22;
+  --color-ink-muted: #5c6b60;
+  --color-primary: #3f6650;
+  --color-primary-dark: #2b4a38;
+  --color-accent: #d69a2d;
+  --color-accent-dark: #b17f1f;
+  --color-border: #dcdfd5;
+  --color-danger: #b8503c;
+  --color-danger-bg: #f7e7e3;
+
+  /* === Tipografi === */
+  --font-display: 'Fraunces', serif;
+  --font-body: 'Work Sans', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+
+  /* === Spacing === */
+  --space-xs: 0.5rem;
+  --space-sm: 0.75rem;
+  --space-md: 1.25rem;
+  --space-lg: 2rem;
+  --space-xl: 3rem;
+
+  /* === Lainnya === */
+  --radius: 10px;
+  --shadow: 0 2px 10px rgba(30, 42, 34, 0.06);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: var(--color-bg);
+  color: var(--color-ink);
+  font-family: var(--font-body);
+  line-height: 1.5;
+}
+
+h1, h2, h3 {
+  font-family: var(--font-display);
+  color: var(--color-ink);
+  margin: 0 0 var(--space-sm) 0;
+}
+
+a {
+  color: var(--color-primary);
+}
+
+button {
+  font-family: var(--font-body);
+  cursor: pointer;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: var(--space-lg);
+}
